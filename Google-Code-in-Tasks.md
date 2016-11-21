@@ -7,6 +7,7 @@ Publiclab recently completed [Internationalization](https://github.com/publiclab
 Test out the Transifex platform in any available language (or add a new language for translation). After testing it out create a research note and a nice video on using the Transifex and all its features. Reach out to the community to encourage using the Transifex platform.
 
 **Task type**: Outreach/Documentation
+
 **Wiki**: http://publiclab.org/wiki/translation
 
 # Create github wiki pages to modularize readme
@@ -29,6 +30,7 @@ Presently users subscribing to tags get email notifications whenever a research 
 
 
 **Task Type**: Code
+
 **Issue**: https://github.com/publiclab/plots2/issues/64
 
 # Calculating view count of a page
@@ -50,6 +52,7 @@ There are lot of research documents and scientific data that has to written on v
 A syntax for writing out equations has to be developed. We can use a LaTeX like syntax or anything that fits suitable. The [MathJax](http://docs.mathjax.org/en/latest/start.html#mathjax-cdn) js library is a good way to implement this.
 
 **Task Type**: Code
+
 **Issue**: https://github.com/publiclab/plots2/issues/125
 
 # Add loading spinners to Ajax buttons
@@ -61,4 +64,5 @@ Ajax requests take some time to complete. There are comments and Like buttons th
 To add spinners to Ajax buttons for comment , like buttons etc at different places. You can use fontawesome icons for spinners.
 
 **Task Type**: Code
+
 **Issue**: https://github.com/publiclab/plots2/issues/132
