@@ -43,6 +43,8 @@ Presently view counts are calculated by simple page refreshes which is a little 
 
 **Task Type**: Code
 
+**Issue**: https://github.com/publiclab/plots2/issues/998
+
 # Using LateX type syntax for equations
 
 ### Overview
