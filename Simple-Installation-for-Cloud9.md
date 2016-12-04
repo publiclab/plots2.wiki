@@ -1,4 +1,4 @@
-This is a quick installation for use with the cloud environment https://c9.io - for more standard, full instructions, see below. 
+This is a quick installation for use with the cloud environment https://c9.io - for more standard, full instructions, see [prerequisites](https://github.com/publiclab/plots2/wiki/Prerequisites) and [installation](https://github.com/publiclab/plots2/wiki/Installation) section.
 
 1. Cloud9 now requires an invite unless you enter a credit card, but there's a workaround -- email plots-dev@googlegroups.com to ask for a free invite to get an account! 
 2. On GitHub, fork this repository to your own GitHub account, creating a `yourname/plots2` project.
