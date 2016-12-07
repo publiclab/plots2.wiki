@@ -21,3 +21,7 @@ Tag-based listings can also be requested in JSON and XML formats:
 * Wikis by tag in XML: https://publiclab.org/wiki/tag/place:*.xml
 * Questions by tag in JSON: https://publiclab.org/questions/tag/spectrometry.json
 * Maps by tag in XML: https://publiclab.org/maps/tag/gulf-coast.xml
+
+To these last, you can do wildcard tag searches using the `*` character, like this:
+
+* https://publiclab.org/tag/event:*.json
