@@ -14,3 +14,10 @@ We also provide RSS feeds for tags and authors, in the format:
 * Authors: https://publiclab.org/feed/authorname.rss
 * Tagged notes: https://publiclab.org/feed/tag/tagname.rss
 * Main feed: https://publiclab.org/feed.rss
+
+Tag-based listings can also be requested in JSON and XML formats:
+
+* Notes by tag in JSON: https://publiclab.org/tag/balloon-mapping.json
+* Wikis by tag in XML: https://publiclab.org/wiki/tag/place:*.xml
+* Questions by tag in JSON: https://publiclab.org/questions/tag/spectrometry.json
+* Maps by tag in XML: https://publiclab.org/maps/tag/gulf-coast.xml
