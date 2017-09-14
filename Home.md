@@ -1,1 +1,1 @@
-Welcome to the plots2 wiki!
+Moved everything to https://github.com/publiclab/plots2/tree/master/doc, thanks!
