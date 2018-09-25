@@ -53,4 +53,17 @@ This will help newcomers get started in a codebase they may not be familiar with
 
 **Links**: https://publiclab.org/notes/warren/10-31-2016/create-a-welcoming-first-timers-only-issue-to-invite-new-software-contributors
 
-****
+## Suggest new changes & Report Bugs 
+
+### Overview 
+
+Find different suggestions/bugs in various fields like testing, coding, documentation etc. and create an issue for them. This will help in doing early bug fixes.
+
+### Objective
+
+This will help users to use bug free code. This will increase the overall experience of the users with Public Labs.
+
+Task type: Coding/Outreachy
+
+**Links**: https://github.com/publiclab/plots2/issues/3460
+***
