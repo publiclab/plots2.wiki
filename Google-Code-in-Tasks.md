@@ -36,3 +36,21 @@ This will help newcomers get started in a codebase they may not be familiar with
 **Links**: https://github.com/publiclab/plots2/issues/3424
 
 ****
+
+## Create a welcoming "first-timers-only" issue to invite new software contributors
+
+### Overview
+
+One way we've been doing this is through first-timers-only issues, which are written in a very engaging, welcoming way, far differently than the usual "just report the bug" type of GitHub issue. To read more about these, check out firsttimersonly.com (the lead image is from their site), which really captures how and why this works, and is beginning to be a movement in open source coding outreach! Beyond the extra welcome, this also includes getting such well-formatted issues out in front of lots of people who may be contributing to open source software for the very first time.
+
+It takes a LOT of work to make a good issue of this type, and we often walk through each step required to actually make the requested changes -- the point is to help newcomers understand that a) they're welcome, and b) what the collaboration workflow looks like.
+
+### Objective
+
+This will help newcomers get started in a codebase they may not be familiar with, expand our community, and help get issues closer to completion! 🔍 🕵️ 
+
+**Task type**: Documentation/Training
+
+**Links**: https://publiclab.org/notes/warren/10-31-2016/create-a-welcoming-first-timers-only-issue-to-invite-new-software-contributors
+
+****
