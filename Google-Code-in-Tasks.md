@@ -1,4 +1,9 @@
-# Review & troubleshoot a newcomer's pull request
+This page lists "reusable" or "multiple use" tasks that we are encouraging Google Code-In participants to do, to learn how to be part of a healthy and supportive collaborative community. All Public Lab reviewers, mentors, and project leaders do these tasks and we are very happy to share them. 
+
+It feels great to help someone else learn some new skills and feel good about their contributions! 🎉 
+
+
+## Review & troubleshoot a newcomer's pull request
 
 ### Overview
 
@@ -15,7 +20,7 @@ This will help newcomers get started in a codebase they may not be familiar with
 ****
 
 
-# Help add code links to existing issues
+## Help add code links to existing issues
 
 ### Overview
 
