@@ -2,6 +2,7 @@ This page lists "reusable" or "multiple use" tasks that we are encouraging Googl
 
 It feels great to help someone else learn some new skills and feel good about their contributions! 🎉 
 
+(see [example GCI issues here](https://developers.google.com/open-source/gci/resources/example-tasks))
 
 ## Review & troubleshoot a newcomer's pull request
 
