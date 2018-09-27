@@ -21,6 +21,25 @@ This will help newcomers get started in a codebase they may not be familiar with
 ****
 
 
+
+## Add screenshots or GIFs to open pull requests to illustrate new features
+
+### Overview
+
+With so many [new contributors](https://code.publiclab.org) (yay! 🙌) we need help reviewing newly submitted code! One way to help is to **download someone's code and take a screenshot** to confirm it works.
+
+### Objective
+
+This will help newcomers get started in a codebase they may not be familiar with, and help get PRs ready to merge! 🔍 🕵️ 
+
+**Task type**: Documentation
+
+**Links**: https://github.com/publiclab/plots2/issues/3513
+
+****
+
+
+
 ## Help add code links to existing issues
 
 ### Overview
