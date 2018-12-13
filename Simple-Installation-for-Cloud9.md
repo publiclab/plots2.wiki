@@ -1,6 +1,6 @@
 This is a quick installation for use with the cloud environment https://c9.io - for more standard, full instructions, see [prerequisites](https://github.com/publiclab/plots2/wiki/Prerequisites) and [installation](https://github.com/publiclab/plots2/wiki/Installation) section.
 
-There is a wikihow page for [step by step installation](https://www.wikihow.com/Register-for-Cloud9}
+There is a wikihow page for [step by step installation](https://www.wikihow.com/Register-for-Cloud9)
 
 Cloud9 was acquired by AWS, so you will be redirected to [this page](https://aws.amazon.com/cloud9/?origin=c9io)
 
