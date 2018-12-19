@@ -1,8 +1,6 @@
-This page lists "reusable" or "multiple use" tasks that we are encouraging Google Code-In participants to do, to learn how to be part of a healthy and supportive collaborative community. All Public Lab reviewers, mentors, and project leaders do these tasks and we are very happy to share them. 
+This page lists "reusable" or "multiple use" tasks that we are encouraging collaborators to do, to learn how to be part of a healthy and supportive collaborative community. All Public Lab reviewers, mentors, and project leaders do these tasks and we are very happy to share them. 
 
 It feels great to help someone else learn some new skills and feel good about their contributions! 🎉 
-
-(see [example GCI issues here](https://github.com/publiclab/plots2/issues?q=is%3Aissue+is%3Aopen+label%3Agci-candidate))
 
 ## Review & troubleshoot a newcomer's pull request
 
