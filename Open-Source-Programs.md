@@ -2,8 +2,9 @@
 
 1. Google Summer of Code
 2. Rails Girls Summer of Code
-3. Outreachy
+3. Outreachy(Summer and Winter)
 4. Google Code-In
+5. Hack October
 
 ### List of Programs to look for in future
 
