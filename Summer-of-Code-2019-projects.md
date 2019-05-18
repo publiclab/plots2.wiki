@@ -12,13 +12,13 @@ Please add the brief introduction and the planning issue link of your project be
 
 **Planning issue link:**
 ***
-### Project 2: 
+### Project 2: Spectral-Workbench-Capture
 
-**Project assignees:** 
+**Project assignees:** Siddhant N Trivedi (@sidntrivedi012)
 
-**Description:**
+**Description:** Refactoring, Testing and Bundling of the "capture" feature of the Spectral Workbench web app in a standalone Javascript Library with an API with the app around it written in React.
 
-**Planning issue link:**
+**Planning issue link:** https://github.com/publiclab/spectral-workbench.js/issues/92
 ***
 ### Project 3: 
 
