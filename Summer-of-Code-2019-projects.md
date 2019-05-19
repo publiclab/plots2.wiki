@@ -28,13 +28,13 @@ Please add the brief introduction and the planning issue link of your project be
 
 **Planning issue link:** https://github.com/publiclab/mapknitter/issues/305
 ***
-### Project 4: 
+### Project 4: Mapknitter Image Management
 
-**Project assignees:** 
+**Project assignees:** Divya Baid (@divyabaid16)
 
-**Description:**
+**Description:** MapKnitter is based around the upload of images, the positioning of those images on a map, and the compositing of those images into map export formats. This project idea focuses on the systems for tracking changes on those images, collecting them into sets, storing image history, and other improvements which we hope will simplify and reconfigure the MapKnitter codebase. 
 
-**Planning issue link:**
+**Planning issue link:** https://github.com/publiclab/mapknitter/issues/608
 ***
 ### Project 5: 
 
