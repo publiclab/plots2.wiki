@@ -22,7 +22,7 @@ Please add the brief introduction and the planning issue link of your project be
 ***
 ### Project 3: Mapknitter DevOps improvements and Rails 3.2 -> Rails 6.0 upgrade
 
-**Project assignees:** @alaxalves and @kaustubh-nair
+**Project assignees:** Álax Alves (@alaxalves) and Kaustubh Nair (@kaustubh-nair)
 
 **Description:** Redesign DevOps pipeling for Development, Test and Production environments. Upgrade Continuous integration workflow. Increase Test Coverage to near ~100%. Fix deprecation warnings. Upgrade project framework version to the latest available.
 
