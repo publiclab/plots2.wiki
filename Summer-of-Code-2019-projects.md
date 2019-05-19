@@ -44,13 +44,13 @@ Please add the brief introduction and the planning issue link of your project be
 
 **Planning issue link:**
 ***
-### Project 6: 
+### Project 6: UI improvements of PublicLab.org
 
-**Project assignees:** 
+**Project assignees:** Lekhika (@CleverFool77) and Gautami (@gautamig54)
 
-**Description:**
+**Description:** Improve the UI design of publiclab.org as per style designs and do further relevant server changes.
 
-**Planning issue link:**
+**Planning issue link:** https://github.com/publiclab/plots2/issues/5739
 ***
 ### Project 7:
 
