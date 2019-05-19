@@ -61,13 +61,13 @@ Please add the brief introduction and the planning issue link of your project be
 **Planning issue link:** https://github.com/publiclab/plots2/issues/5742
 https://github.com/publiclab/plots2/issues/5745
 ***
-### Project 8:
+### Project 8: Extend leaflet environmental layers
 
-**Project assignees:** 
+**Project assignees:** Ananya Arun (@ananyaarun)
 
-**Description:**
+**Description:** Extend Leaflet Environmental Layers with new layer menu and layer addition workflow
 
-**Planning issue link:**
+**Planning issue link:** https://github.com/publiclab/leaflet-environmental-layers/issues/173
 ***
 ### Project 9: 
 
