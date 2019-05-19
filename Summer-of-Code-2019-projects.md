@@ -20,13 +20,13 @@ Please add the brief introduction and the planning issue link of your project be
 
 **Planning issue link:** https://github.com/publiclab/spectral-workbench.js/issues/92
 ***
-### Project 3: 
+### Project 3: Mapknitter DevOps improvements and Rails 3.2 -> Rails 6.0 upgrade
 
-**Project assignees:** 
+**Project assignees:** @alaxalves and @kaustubh-nair
 
-**Description:**
+**Description:** Redesign DevOps pipeling for Development, Test and Production environments. Upgrade Continuous integration workflow. Increase Test Coverage to near ~100%. Fix deprecation warnings. Upgrade project framework version to the latest available.
 
-**Planning issue link:**
+**Planning issue link:** https://github.com/publiclab/mapknitter/issues/305
 ***
 ### Project 4: 
 
