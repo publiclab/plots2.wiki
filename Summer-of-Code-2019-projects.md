@@ -65,7 +65,8 @@ https://github.com/publiclab/plots2/issues/5745
 
 **Project assignees:** Ananya Arun (@ananyaarun)
 
-**Description:** Extend Leaflet Environmental Layers with new layer menu and layer addition workflow
+**Description:** Extend Leaflet Environmental Layers with new layer menu and layer addition workflow.
+LEL a new library, is rapidly seeing many new layers, and this project aims to add some additional structure to help make the display/management of this map data smoother.
 
 **Planning issue link:** https://github.com/publiclab/leaflet-environmental-layers/issues/173
 ***
