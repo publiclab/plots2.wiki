@@ -36,11 +36,11 @@ Please add the brief introduction and the planning issue link of your project be
 
 **Planning issue link:** https://github.com/publiclab/mapknitter/issues/608
 ***
-### Project 5: 
+### Project 5: Mapknitter synchronous editing
 
-**Project assignees:** 
+**Project assignees:** Vidit (@ViditChitkara) and Divya (@divyabaid16)
 
-**Description:**
+**Description:** Mapknitter Synchronous Editing is a long-sought feature of MapKnitter is the ability to collaborate in real time on image upload and placement as if it were Google Docs. 
 
 **Planning issue link:**
 ***
