@@ -52,7 +52,7 @@ Please add the brief introduction and the planning issue link of your project be
 
 **Planning issue link:** https://github.com/publiclab/plots2/issues/5739
 ***
-### Project 7:
+### Project 7: Notification System
 
 **Project assignees:** Naman Gupta (@namangupta01) and Gautami Gupta (@gautamig54)
 
