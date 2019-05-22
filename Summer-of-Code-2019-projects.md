@@ -48,7 +48,7 @@ Please add the brief introduction and the planning issue link of your project be
 
 **Project assignees:** Lekhika (@CleverFool77) and Gautami Gupta (@gautamig54)
 
-**Description:** Improve the UI design of publiclab.org as per style designs and do further relevant server changes.
+**Description:** Improve the UI design of publiclab.org as per style guide designs and do further relevant server changes.
 
 **Planning issue link:** https://github.com/publiclab/plots2/issues/5739
 ***
