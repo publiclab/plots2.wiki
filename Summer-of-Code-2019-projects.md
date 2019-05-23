@@ -70,13 +70,13 @@ LEL a new library, is rapidly seeing many new layers, and this project aims to a
 
 **Planning issue link:** https://github.com/publiclab/leaflet-environmental-layers/issues/173
 ***
-### Project 9: 
+### Project 9: Community toolbox overhaul
 
-**Project assignees:** 
+**Project assignees:** Rishabh Rawat (@Rishabh570)
 
-**Description:**
+**Description:** Add features to code.publiclab.org to take a better look at the growing community while maintaining its reliability with tests and adding documentation so everyone can get along.
 
-**Planning issue link:**
+**Planning issue link:** https://github.com/publiclab/community-toolbox/issues/199
 ***
 ### Project 10: 
 
