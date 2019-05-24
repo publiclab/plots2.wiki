@@ -84,7 +84,7 @@ LEL a new library, is rapidly seeing many new layers, and this project aims to a
 
 **Description:** An HTML, CSS and JavaScript-based stand-alone library for uploading CSV based (sensor) data and plotting graphs through it by column selection, apart from other features like different import and export options, range slider and multiple graphs from the same or different file. This library will be integrated with the main site as well, which would allow a more personalized user experience through the data they have uploaded.
 
-**Planning issue link:**
+**Planning issue link:** https://github.com/publiclab/simple-data-grapher
 ***
 ### Project 11: 
 
