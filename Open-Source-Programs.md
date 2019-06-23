@@ -4,7 +4,7 @@
 2. Rails Girls Summer of Code - Jun to Sep
 3. Outreachy(Summer and Winter) - May to Aug and Dec to Apr
 4. Google Code-In - Oct to Dec
-5. Hackoctober - October
+5. Hacktoberfest - October
 
 ### List of Programs to look for in future
 
