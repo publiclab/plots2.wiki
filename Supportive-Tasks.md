@@ -2,11 +2,13 @@ This page lists "reusable" or "multiple use" tasks that we are encouraging colla
 
 It feels great to help someone else learn some new skills and feel good about their contributions! 🎉 
 
+You can help your mentors out by taking on these supportive tasks! This will both allow you to contribute to the open-source community, and decrease the load on your mentors!
+
 ## Review & troubleshoot a newcomer's pull request
 
 ### Overview
 
-As part of our ongoing work to [welcome newcomers](https://code.publiclab.org), we need to help them make well-formatted pull requests, and troubleshoot the issues they encounter. 
+As part of our ongoing work to [welcome newcomers](https://code.publiclab.org), we need to help them make well-formatted pull requests, and troubleshoot the issues they encounter. You should leave your feedback in the comments of the PR. 
 
 ### Objective
 
@@ -24,7 +26,9 @@ This will help newcomers get started in a codebase they may not be familiar with
 
 ### Overview
 
-With so many [new contributors](https://code.publiclab.org) (yay! 🙌) we need help reviewing newly submitted code! One way to help is to **download someone's code and take a screenshot** to confirm it works.
+With so many [new contributors](https://code.publiclab.org) (yay! 🙌) we need help reviewing newly submitted code! One way to help is to **download someone's code and take a screenshot** to confirm it works. You should only upload screenshots on PRs where people are inactive for more than one week. Also note, you will not get extra points for uploading screenshots inside your own PR. 
+
+But most importantly, upload as many screenshots as you want (as long as they are helpful) :tada: 
 
 ### Objective
 
